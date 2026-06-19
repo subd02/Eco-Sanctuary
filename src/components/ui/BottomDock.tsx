@@ -15,7 +15,7 @@ export default function BottomDock() {
   ];
 
   return (
-    <div className="absolute bottom-6 left-1/2 -translate-x-1/2 z-20">
+    <div className="absolute bottom-6 left-1/2 -translate-x-1/2 z-50">
       <motion.div 
         initial={{ y: 50, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
