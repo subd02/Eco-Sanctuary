@@ -42,7 +42,7 @@ Users log impact choices across an expanded 6-tier lifestyle catalog:
 
 ### 3. Zustand Multiplier Streak Engine
 Features a bulletproof state tracking matrix governed by sequential transaction timestamps.
-* Logging actions on consecutive days fires a streak tracker that increments a global **XP Multiplier** (up to a $2.0\times$ cap), displaying a flaming HUD badge indicator.
+* Logging actions on consecutive days fires a streak tracker that increments a global **XP Multiplier** (up to a 2.0x cap), displaying a flaming HUD badge indicator.
 * **Developer Time-Shift Trigger:** Includes a hidden development override built directly into the flaming HUD component. Clicking the badge backward-shifts store timestamps by exactly 24 hours, allowing immediate testing of Day-Pass, Multiplier Scaling, and Streak Reset cycles on command.
 
 ### 4. Eco-Marketplace & Analytics Dashboard
@@ -70,3 +70,35 @@ Follow these steps to spin up the 3D rendering pipeline and environment on your 
    ```bash
    git clone [https://github.com/subd02/Eco-Sanctuary.git](https://github.com/subd02/Eco-Sanctuary.git)
    cd Eco-Sanctuary
+   ```
+
+2. **Install Dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Boot the Development Server:**
+   ```bash
+   npm run dev
+   ```
+
+4. **Open the Project:**
+   Navigate to http://localhost:3000 in your browser. 
+
+5. **Production Build Compilation:**
+   Verify code bundling and engine optimizations cleanly pass ahead of hosting infrastructure swaps:
+   ```bash
+   npm run build
+   ```
+
+---
+
+## 🌐 Deployment Configuration
+
+This project is fully optimized for automated edge network hosting via **Vercel**:
+
+```bash
+# Deploy to production environment seamlessly via Vercel CLI
+vercel --prod
+```
+The workspace ships with an optimized `.gitignore` and customized asset path routing, ensuring static meshes, geometries, and textures contained in the `/public` root resolve cleanly across serverless pipelines.
