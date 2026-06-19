@@ -1,36 +1,72 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌿 EcoSanctuary
 
-## Getting Started
+EcoSanctuary is a high-end, interactive 3D procedural simulation and gamified lifestyle tracker designed to transform real-world sustainable actions into a flourishing virtual ecosystem. Built for modern web browsers, the application transitions environmental accountability from a chore into an immersive, visually striking indie-game experience.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Live Demo & Deployment
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+* **Live Production URL:** [https://eco-sanctuary.vercel.app](https://eco-sanctuary.vercel.app)
+* **Repository:** [https://github.com/subd02/Eco-Sanctuary](https://github.com/subd02/Eco-Sanctuary)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🎨 Visual Identity & Game Design
 
-## Learn More
+EcoSanctuary abandons flat toon-shading for a rich, high-end, **stylized low-poly aesthetic** powered by complex web graphics pipelines:
 
-To learn more about Next.js, take a look at the following resources:
+* **Faceted Low-Poly Textures:** Utilizes explicit mathematical `flatShading` maps across procedural island geometries to create crisp, hand-carved crystal stone and low-poly foliage surfaces that catch light naturally.
+* **Cinematic Color Theory & Lighting:** Replaces flat white lighting with dual-tone ambient profiles. A warm, golden sun (`#fffaf0`) casts rich, dramatic real-time shadows, contrasted against a slate-purple (`#5c527f`) and sky-blue hemisphere gradient to bring unmatched color depth to shadowed drop-offs.
+* **Atmospheric Particle Engine:** Injects a dynamic sub-scene system using conditional `@react-three/drei` particle matrices. The air quality shifts fluidly based on your ecosystem's real-time health score:
+  * *Critical Smog (Tier 1):* Heavy, slow-moving grey dust particles settling low across barren dirt layers.
+  * *Neutral/Lush (Tier 2):* Soft, ethereal white ambient mist particles floating lazily over fresh grass.
+  * *Crystal Clear (Tier 3):* Hyper-bright, ascending emerald-green fireflies and magic pollen.
+* **Juiced Micro-Animations:** Custom marketplace assets (Wind Turbines, Solar Panels) are mathematically lerped (`THREE.MathUtils.lerp`) from scale `0` to `1` on mount, generating a beautiful organic "pop-in" effect when returning from the store view.
+* **Glassmorphic UI HUD:** The control panels leverage deep CSS backdrop filters, frosted opacity layers, and high-frequency spring physics via Framer Motion to anchor the user interface over the 3D canvas viewport seamlessly.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🕹️ Core Gameplay Mechanics
 
-## Deploy on Vercel
+### 1. The Evolving 3D Sanctuary
+The player is anchored to three floating island masses that evolve through architectural layers (Grass, Dirt, Cliff) mapped to individual global health states. Purchasing upgrades permanently links and renders interactive green infrastructure directly onto the landmass terrain.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 2. High-Fidelity Action Log
+Users log impact choices across an expanded 6-tier lifestyle catalog:
+* **Sustainable Commute:** Biking/walking to slash carbon entries. (+50 XP / +20 Coins)
+* **Plant-Based Diet:** Skipping meat to conserve regional water tables. (+30 XP / +15 Coins)
+* **Home Efficiency:** Unplugging vampire loads and adjusting active appliances. (+20 XP / +10 Coins)
+* **Zero-Waste:** Composting and dedicated recycling loops. (+25 XP / +10 Coins)
+* **Under-5 Min Shower:** Fast water-preservation tracker. (+20 XP / +8 Coins)
+* **Digital Footprint:** Mass clearing digital server storage load. (+15 XP / +5 Coins)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### 3. Zustand Multiplier Streak Engine
+Features a bulletproof state tracking matrix governed by sequential transaction timestamps.
+* Logging actions on consecutive days fires a streak tracker that increments a global **XP Multiplier** (up to a $2.0\times$ cap), displaying a flaming HUD badge indicator.
+* **Developer Time-Shift Trigger:** Includes a hidden development override built directly into the flaming HUD component. Clicking the badge backward-shifts store timestamps by exactly 24 hours, allowing immediate testing of Day-Pass, Multiplier Scaling, and Streak Reset cycles on command.
+
+### 4. Eco-Marketplace & Analytics Dashboard
+Earned EcoCoins can be exchanged for virtual island infrastructure upgrades or converted into actual localized green reward items. Data streams directly feed into an analytical distribution wheel tracking relative water, carbon, and energy metrics over active timelines.
+
+---
+
+## 🛠️ Technical Stack & Architecture
+
+* **Framework:** Next.js (App Router Architecture)
+* **Language:** TypeScript
+* **3D Engine:** Three.js / React Three Fiber (`@react-three/fiber`)
+* **3D Helpers & Post-Processing:** `@react-three/drei` & `@react-three/postprocessing`
+* **State Management:** Zustand (Persistent, reactive global slice store)
+* **Motion & Micro-Interactions:** Framer Motion
+* **Styling Engine:** Tailwind CSS / Tailwind-Merge / Clsx
+
+---
+
+## 📦 Installation & Local Development
+
+Follow these steps to spin up the 3D rendering pipeline and environment on your local machine:
+
+1. **Clone the Repository:**
+   ```bash
+   git clone [https://github.com/subd02/Eco-Sanctuary.git](https://github.com/subd02/Eco-Sanctuary.git)
+   cd Eco-Sanctuary
